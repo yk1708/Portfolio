@@ -1,10 +1,9 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 import { useRef } from 'react';
 import { GraduationCap } from 'lucide-react';
 import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 
-const EducationCard = ({ edu, index }: { edu: any; index: number }) => {
-  const ref = useRef<HTMLDivElement>(null);
+const EducationCard = ({ edu, index }) => {
+  const ref = useRef(null);
   const isVisible = useIntersectionObserver(ref, { threshold: 0.1 });
 
   return (

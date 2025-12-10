@@ -3,7 +3,7 @@ import { Briefcase, CheckCircle2 } from 'lucide-react';
 import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 
 const Experience = () => {
-  const ref = useRef<HTMLDivElement>(null);
+  const ref = useRef(null);
   const isVisible = useIntersectionObserver(ref, { threshold: 0.1 });
   
   const workDescription = [

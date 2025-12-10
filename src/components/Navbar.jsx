@@ -39,7 +39,7 @@ const Navbar = () => {
     { name: 'Skills', href: '#skills' },
   ];
 
-  const handleNavClick = (href: string) => {
+  const handleNavClick = (href) => {
     setMenuOpen(false);
     const element = document.querySelector(href);
     element?.scrollIntoView({ behavior: 'smooth' });

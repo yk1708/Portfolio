@@ -1,11 +1,10 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 import { useState } from 'react';
 import { FolderGit2, Star } from 'lucide-react';
 
-const ProjectCard = ({ project }: { project: any }) => {
+const ProjectCard = ({ project }) => {
   const [tilt, setTilt] = useState({ x: 0, y: 0 });
   
-  const handleMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+  const handleMouseMove = (e) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = (e.clientX - rect.left) / rect.width;
     const y = (e.clientY - rect.top) / rect.height;
@@ -50,7 +49,7 @@ const ProjectCard = ({ project }: { project: any }) => {
             Key Features
           </h4>
           <ul className="space-y-2.5">
-            {project.features.map((feature: string, idx: number) => (
+            {project.features.map((feature, idx) => (
               <li key={idx} className="text-gray-700 dark:text-gray-300 text-sm flex items-start gap-3">
                 <span className="text-indigo-600 dark:text-indigo-400 mt-1 text-lg">✓</span>
                 <span className="leading-relaxed">{feature}</span>
@@ -60,7 +59,7 @@ const ProjectCard = ({ project }: { project: any }) => {
         </div>
         
         <div className="flex flex-wrap gap-2">
-          {project.tags.map((tag: string, idx: number) => (
+          {project.tags.map((tag, idx) => (
             <span
               key={idx}
               className="px-4 py-1.5 bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-xs rounded-full font-semibold shadow-md hover:shadow-lg transition-shadow"

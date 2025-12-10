@@ -1,4 +1,4 @@
-import { useState, type FormEvent } from 'react';
+import { useState } from 'react';
 import { Send, Mail, User, MessageSquare } from 'lucide-react';
 
 const ContactForm = () => {
@@ -8,7 +8,7 @@ const ContactForm = () => {
     message: '',
   });
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = (e) => {
     e.preventDefault();
     // Add your form submission logic here
     alert('Thank you for your message! I will get back to you soon.');

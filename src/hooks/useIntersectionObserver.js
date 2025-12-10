@@ -1,9 +1,6 @@
-import { useEffect, useState, type RefObject } from 'react';
+import { useEffect, useState } from 'react';
 
-export const useIntersectionObserver = (
-  ref: RefObject<Element | null>,
-  options?: IntersectionObserverInit
-): boolean => {
+export const useIntersectionObserver = (ref, options) => {
   const [isIntersecting, setIsIntersecting] = useState(false);
 
   useEffect(() => {

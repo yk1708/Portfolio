@@ -1,12 +1,9 @@
-import { useRef, type ReactNode } from 'react';
+import { useRef } from 'react';
 import { Code2, Database, GitBranch, Users } from 'lucide-react';
 import { useIntersectionObserver } from '../hooks/useIntersectionObserver';
 
-type Skill = { name: string; level?: number };
-type Category = { title: string; icon: ReactNode; skills: Skill[]; color: string };
-
-const SkillCard = ({ category, index }: { category: Category; index: number }) => {
-  const ref = useRef<HTMLDivElement>(null);
+const SkillCard = ({ category, index }) => {
+  const ref = useRef(null);
   const isVisible = useIntersectionObserver(ref, { threshold: 0.1 });
 
   return (
